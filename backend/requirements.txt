@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+supabase
+boto3
+pydub
+openai
+httpx
+yt-dlp
+# spleeter
+
